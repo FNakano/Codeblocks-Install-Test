@@ -29,9 +29,13 @@ Nesta seção serão apresentados os passos para instalação do compilador, do 
 3. Clique no botão Go - isto abre o assistente de configuração de aplicação para console [Captura de Tela](./4949605348427893704.jpg)
 4. Clique em Next - isto abre um pop-up para selecionar a linguagem, escolha C [Captura de tela](./4949605348427893705.jpg)
 5. Clique em Next - isto abre um pop-up [Captura de tela](./4949605348427893708.jpg)
-6. Preencha o campo Project Title com o nome que desejar, clique no botão com reticências, crie uma nova pasta onde o projeto será criado  [Captura de tela](./4949605348427893708.jpg)  
+6. Preencha o campo Project Title com o nome que desejar, clique no botão com reticências, crie uma nova pasta (botão direito do mouse). O projeto será criado nessa pasta [Captura de tela](./4949605348427893707.jpg)  
 7. Clique em Selecionar pasta - isto fecha o pop-up  [Captura de Tela](./4949605348427893708.jpg)
 8. Clique em Next - isto abre um pop-up, deixe as configurações como estão [Captura de Tela](./4949605348427893709.jpg)
 9. Clique em Finish - isto cria a estrutura de diretórios. Navegue pelos diretórios no frame Management à esquerda do editor de texto. [Captura de Tela](./4949605348427893700.jpg)
 10. No diretório *Sources* há um arquivo de nome `main.c` contendo um olá mundo. [Captura de Tela](./4949605348427893701.jpg)
 11. Clique no botão *Build and Run* (engrenagem e play) - o programa é compilado e executado, um prompt é aberto e a mensagem é mostrada.  [Captura de Tela](./4949605348427893706.jpg) 
+
+## Comentários e Correções
+
+Caso tenha alguma sugestão ou comentário, no menu do alto da página use *Discussions*. Caso queira informar um erro, no menu do alto da página use *Issues*. Caso queira propor uma nova versão para este documento, faça *Pull Request*. Nos três casos as propostas serão analisadas - não há garantia que a sugestão seja adotada. 
